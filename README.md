@@ -66,7 +66,7 @@ DateOnly vence = DiasHabiles.SumarDiasHabiles(new DateOnly(2026, 6, 26), 15, opc
 ## Cómo cuenta los días hábiles
 
 - No son hábiles: domingos, festivos y, por defecto, sábados.
-- El conteo empieza **el día siguiente** a la fecha de inicio (Ley 142 de 1994, art. 158).
+- El conteo empieza **el día siguiente** a la fecha de inicio: el día de presentación no es uno de los días del plazo. El art. 158 de la Ley 142 de 1994 (subrogado por el art. 123 del Decreto 2150 de 1995) fija 15 días hábiles "contados a partir de la fecha de su presentación".
 - Si la fecha de inicio es festivo o fin de semana, también se empieza a contar desde el día siguiente.
 - Sumar 0 días devuelve la misma fecha, sin contar nada.
 - Un número negativo de días lanza `ArgumentOutOfRangeException`.
@@ -93,7 +93,7 @@ La Pascua se calcula con el algoritmo gregoriano anónimo (Meeus/Jones/Butcher).
 
 ## Fuentes
 
-- [Ley 142 de 1994](https://normas.cra.gov.co/Gestor/Docs/ley_0142_1994.htm), art. 158 (plazo de 15 días hábiles).
+- [Ley 142 de 1994](https://normas.cra.gov.co/Gestor/Docs/ley_0142_1994.htm), art. 158, subrogado por el art. 123 del Decreto 2150 de 1995 (plazo de 15 días hábiles).
 - [Ley 51 de 1983](https://funcionpublica.gov.co/eva/gestornormativo/norma_pdf.php?i=4954) (traslado de festivos al lunes).
 - [Ley 2578 de 2026](https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=193309) (festivo de la Virgen de Chiquinquirá).
 - [Superservicios, Concepto 735 de 2019](https://www.ambitojuridico.com/sites/default/files/BancoMedios/Archivos/cpto-735ss-19.pdf) (el sábado como día hábil).

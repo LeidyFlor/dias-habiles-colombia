@@ -30,7 +30,8 @@ public static class DiasHabiles
 
     /// <summary>
     /// Suma días hábiles a una fecha. El conteo empieza el día siguiente a <paramref name="inicio"/>,
-    /// como los términos de una PQR (Ley 142 de 1994, art. 158).
+    /// porque el día de inicio no es uno de los días del plazo (por ejemplo, los 15 días hábiles
+    /// de una PQR, Ley 142 de 1994, art. 158).
     /// Con 0 días devuelve la misma fecha, sin contar nada.
     /// </summary>
     /// <exception cref="ArgumentOutOfRangeException">Si <paramref name="dias"/> es negativo.</exception>
